@@ -1,0 +1,19 @@
+{
+  "name": "YouTube Transcript Downloader",
+  "description": "Download transcripts for the current YouTube video, or all videos in a playlist, as .txt files.",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "permissions": ["downloads", "scripting", "activeTab"],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Toggle transcript button"
+  },
+  "host_permissions": ["https://www.youtube.com/*"],
+  "background": {
+    "service_worker": "service_worker.js"
+  }
+}
